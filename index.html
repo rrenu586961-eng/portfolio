@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <h2 class="logo">Port<span>folio.</span></h2>
+
+            <ul id="menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="menu-icon" id="menuIcon">☰</div>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="home-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+            <h1>Hi, I'm <span>Renuka G V</span></h1>
+            <h2>Computer Science Student</h2>
+            <p>
+                I am passionate about web development and technology.
+                I enjoy creating simple, creative and user-friendly websites.
+            </p>
+            <a href="#projects" class="btn">Explore My Work</a>
+        </div>
+
+        <div class="profile">
+            <div class="profile-circle">👩‍💻</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="heading">About <span>Me</span></h2>
+
+        <div class="about-content">
+            <p>
+                I am a Computer Science Engineering student interested
+                in software development and frontend web development.
+                I enjoy learning new technologies and improving my
+                programming skills through practical projects.
+            </p>
+
+            <div class="about-tabs">
+                <button class="tab active" data-tab="education">Education</button>
+                <button class="tab" data-tab="interests">Interests</button>
+            </div>
+
+            <div class="tab-content" id="education">
+                <h3>Education</h3>
+                <p>Computer Science Engineering</p>
+                <p>New Horizon College of Engineering</p>
+                <p>Currently pursuing my degree</p>
+            </div>
+
+            <div class="tab-content hidden" id="interests">
+                <h3>My Interests</h3>
+                <p>Frontend Web Development</p>
+                <p>Software Development</p>
+                <p>Learning New Technologies</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2 class="heading">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+            <div class="skill-card">
+                <h3>HTML</h3>
+                <p>Creating website structures</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>CSS</h3>
+                <p>Designing responsive websites</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Adding interactivity to websites</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>C Programming</h3>
+                <p>Learning programming fundamentals</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Python</h3>
+                <p>Basic programming knowledge</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h2 class="heading">My <span>Projects</span></h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <div class="project-icon">📚</div>
+                <h3>My Library Hub</h3>
+                <p>
+                    A simple website for organizing and accessing
+                    academic study materials.
+                </p>
+                <span>HTML | CSS</span>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🌱</div>
+                <h3>Plastic Awareness Website</h3>
+                <p>
+                    A website designed to spread awareness about
+                    reducing plastic usage.
+                </p>
+                <span>HTML | CSS | JavaScript</span>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">💻</div>
+                <h3>Personal Portfolio</h3>
+                <p>
+                    A personal website to showcase my skills,
+                    education and projects.
+                </p>
+                <span>HTML | CSS | JavaScript</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+
+        <div class="contact-content">
+            <p>Interested in connecting or discussing opportunities?</p>
+
+            <form id="contactForm">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <textarea id="message" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+
+            <p id="successMessage"></p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Renuka G V | My Portfolio</p>
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
